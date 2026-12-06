@@ -1,0 +1,6 @@
+{
+  "name": "أنا.. نسخة أجمل | MY BEST 60",
+  "description": "رحلة تطوير ذات شخصية متكاملة لمدة 60 يوماً للمرأة، لبناء عادات يومية راقية في المظهر، الصحة، الروح، الثقافة، وتنظيم الحياة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

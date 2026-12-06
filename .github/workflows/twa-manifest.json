@@ -1,0 +1,24 @@
+{
+  "packageId": "com.mybest60.app",
+  "host": "your-domain.example.com",
+  "name": "أنا.. نسخة أجمل | MY BEST 60",
+  "launcherName": "نسخة أجمل",
+  "display": "standalone",
+  "themeColor": "#FAF6F0",
+  "navigationColor": "#FAF6F0",
+  "backgroundColor": "#FAF6F0",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://your-domain.example.com/pwa-512x512.png",
+  "maskableIconUrl": "https://your-domain.example.com/pwa-maskable-512x512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "mybest60"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "fallbackType": "customtabs",
+  "enableSiteSettingsShortcut": "true",
+  "orientation": "portrait"
+}
